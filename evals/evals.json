@@ -1,0 +1,23 @@
+{
+  "skill_name": "photoembroidery",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want to do some photoembroidery. I have a few family photos from our trip to Lalbagh botanical garden — grandparents walking with the kids. I do sashiko and want to make a 5x7 print I can stitch on. Can you help me pick a good photo and figure out the design?",
+      "expected_output": "Skill should ask for photos, assess which works best (landscape, clear subject-bg separation), recommend selective color treatment, propose wave-dominant sashiko patterns with optional accents, and offer to produce dot pierce guide + stitched preview at 5x7 300 DPI.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I have an edited version of a family photo where the people are in color but the background is black and white. I want waves throughout the background with a small ripple in one corner. No stitches over the people. Can you create a stitch guide I can print on a 4x6 photo?",
+      "expected_output": "Skill should use saturation-diff masking (original vs edited), generate waves as dominant pattern, place ripple accent with exclusion zone so waves don't overlap it, mask out people, produce dot-only pierce guide at 1800x1200 (4x6 300 DPI) plus stitched preview.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I am a beginner at photoembroidery but advanced at sashiko. I want to start simple — just waves on the background of this autumn portrait. What thread color would look good and what should I know before I print?",
+      "expected_output": "Skill should acknowledge the experience split (advanced sashiko but beginner photoembroidery = start simple, waves only), recommend thread colors with rationale tied to the photo's tones, and share practical printing notes (matte finish, needle size, stitch order, no scaling).",
+      "files": []
+    }
+  ]
+}
